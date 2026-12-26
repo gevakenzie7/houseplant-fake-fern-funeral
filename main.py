@@ -11,7 +11,7 @@ import os
 
 ENTRY = (
     "You left me with your cousin for nine days; he watered the "
-    "fake fern twice and me never. Tell him the funeral is "
+    "fake fern twice and me never, so tell him the funeral is "
     "Saturday\u2014he's catering."
 )
 
